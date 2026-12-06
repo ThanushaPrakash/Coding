@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/ThanushaPrakash/Coding/tree/master/0020-valid-parentheses) |
+| [0392-is-subsequence](https://github.com/ThanushaPrakash/Coding/tree/master/0392-is-subsequence) |
 | [3884-first-matching-character-from-both-ends](https://github.com/ThanushaPrakash/Coding/tree/master/3884-first-matching-character-from-both-ends) |
 ## Stack
 |  |
@@ -19,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0392-is-subsequence](https://github.com/ThanushaPrakash/Coding/tree/master/0392-is-subsequence) |
 | [0977-squares-of-a-sorted-array](https://github.com/ThanushaPrakash/Coding/tree/master/0977-squares-of-a-sorted-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/ThanushaPrakash/Coding/tree/master/3884-first-matching-character-from-both-ends) |
 ## Array
@@ -29,4 +31,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0977-squares-of-a-sorted-array](https://github.com/ThanushaPrakash/Coding/tree/master/0977-squares-of-a-sorted-array) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0392-is-subsequence](https://github.com/ThanushaPrakash/Coding/tree/master/0392-is-subsequence) |
 <!---LeetCode Topics End-->
