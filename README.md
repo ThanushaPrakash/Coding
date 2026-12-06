@@ -19,5 +19,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0977-squares-of-a-sorted-array](https://github.com/ThanushaPrakash/Coding/tree/master/0977-squares-of-a-sorted-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/ThanushaPrakash/Coding/tree/master/3884-first-matching-character-from-both-ends) |
+## Array
+|  |
+| ------- |
+| [0977-squares-of-a-sorted-array](https://github.com/ThanushaPrakash/Coding/tree/master/0977-squares-of-a-sorted-array) |
+## Sorting
+|  |
+| ------- |
+| [0977-squares-of-a-sorted-array](https://github.com/ThanushaPrakash/Coding/tree/master/0977-squares-of-a-sorted-array) |
 <!---LeetCode Topics End-->
